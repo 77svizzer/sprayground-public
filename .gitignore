@@ -1,0 +1,8 @@
+# No build output or source should be committed to this distribution repository.
+*.pdb
+*.obj
+*.ilk
+build/
+dist/
+*.key
+*.pfx
